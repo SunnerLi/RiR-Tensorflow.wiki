@@ -15,12 +15,13 @@ Result
 ---
 First, I use CIFAR10 just like the original paper descript. I train for 4 epoches, and 400 random bagged image are selected in each epoches. The result is shown below:    
 
-..result..
+![](https://github.com/SunnerLi/rir/blob/master/img/cifar_400_4.png)
 
 However, I also use MNIST to train the models. 2 epoches are adopted and 200 random bagged image are selected in each epoches. The result is shown below:
 
-..result..
+![](https://github.com/SunnerLi/rir/blob/master/img/MNIST_400_2.png)
 
 
 Conclusion
 ---
+hi
