@@ -5,3 +5,22 @@
 Abstract
 ---
 This is the simplified implementation of the paper - resnet in resnet: generalizing residual architectures[1]. This project adopts 3 different models: usual CNN, ResNet and ResNet in ResNet (RiR) structure. Moreover, I use two dataset to train the models. After surveying, no other tensorflow implementation can be found. As the result, I write this program to evaluate if the idea of RiR is practical. There's another chainer implementation [here](https://github.com/nutszebra/resnet_in_resnet). 
+
+Structure
+---
+
+..graph..
+
+Result
+---
+First, I use CIFAR10 just like the original paper descript. I train for 4 epoches, and 400 random bagged image are selected in each epoches. The result is shown below:    
+
+..result..
+
+However, I also use MNIST to train the models. 2 epoches are adopted and 200 random bagged image are selected in each epoches. The result is shown below:
+
+..result..
+
+
+Conclusion
+---
