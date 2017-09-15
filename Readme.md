@@ -24,4 +24,8 @@ However, I also use MNIST to train the models. 2 epoches are adopted and 200 ran
 
 Conclusion
 ---
-hi
+As you can see in the first result image, the RiR structure really does the good job. The ResNet in ResNet structure not only learns the identity mapping but also learns the residual concepts. However, it shows the worst performance in MNIST. The reason I guess is that the RiR structure cannot do very well in the images which don't have complex feature formation. As the result, the usual CNN is still a great model in some cases. The more argument can be shown in the ultra deep structure.     
+
+Reference
+---
+[1]
