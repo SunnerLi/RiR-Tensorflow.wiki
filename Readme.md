@@ -9,7 +9,7 @@ This is the simplified implementation of the paper - resnet in resnet: generaliz
 Structure
 ---
 
-..graph..
+![](https://github.com/SunnerLi/rir/blob/master/img/structure.jpg)
 
 Result
 ---
