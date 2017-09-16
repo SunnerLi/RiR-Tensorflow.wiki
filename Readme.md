@@ -34,5 +34,5 @@ As you can see in the first result image, the RiR structure really does the good
 
 Reference
 ---
-[1]	S. Targ, D. Almeida, and K. Lyman, “RESNET IN RESNET: GENERALIZING RESIDUAL ARCHITECTURES,” __arxiv,__ 2016.
+[1]	S. Targ, D. Almeida, and K. Lyman, “RESNET IN RESNET: GENERALIZING RESIDUAL ARCHITECTURES,” _arxiv,_ 2016.
 
