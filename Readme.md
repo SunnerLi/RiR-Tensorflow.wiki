@@ -9,7 +9,13 @@ This is the simplified implementation of the paper - resnet in resnet: generaliz
 Structure
 ---
 
+* left: the usual CNN
+* middle: ResNet
+* right: RiR    
+
 ![](https://github.com/SunnerLi/rir/blob/master/img/structure.jpg)
+
+<br/>
 
 Result
 ---
