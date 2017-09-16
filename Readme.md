@@ -9,9 +9,9 @@ This is the simplified implementation of the paper - resnet in resnet: generaliz
 Structure
 ---
 
-* left: the usual CNN
-* middle: ResNet
-* right: RiR    
+* Left: the usual CNN
+* Middle: ResNet
+* Right: RiR    
 
 ![](https://github.com/SunnerLi/rir/blob/master/img/structure.jpg)
 
@@ -30,9 +30,9 @@ However, I also use MNIST to train the models. 2 epoches are adopted and 200 ran
 
 Conclusion
 ---
-As you can see in the first result image, the RiR structure really does the good job. The ResNet in ResNet structure not only learns the identity mapping but also learns the residual concepts. However, it shows the worst performance in MNIST. The reason I guess is that the RiR structure cannot do very well in the images which don't have complex feature formation. As the result, the usual CNN is still a great model in some cases. The more argument can be found in the ultra deep structure.     
+As you can see in the first result image, the RiR structure really does the good job. The ResNet in ResNet structure not only learns the identity mapping but also learns the residual concepts. However, it shows the worse performance in MNIST. The reason I guess is that the RiR structure cannot do very well in the images which don't have complex feature formation. As the result, the usual CNN might be a great model in some cases. The more argument can be found in the ultra deep structure.     
 
 Reference
 ---
-[1]	S. Targ, D. Almeida, and K. Lyman, “RESNET IN RESNET: GENERALIZING RESIDUAL ARCHITECTURES,” 2016.
+[1]	S. Targ, D. Almeida, and K. Lyman, “RESNET IN RESNET: GENERALIZING RESIDUAL ARCHITECTURES,” __arxiv,__ 2016.
 
